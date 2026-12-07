@@ -4,7 +4,7 @@
 
 The ADP tools as an Eclipse plug-in. There is no plug-in code yet; once there is, the Build workflow offers the plug-in's update site as a download from each run.
 
-ADP, A Different Perspective, is a range of task-focused tools: diagrams, designers and editors. The site is at <https://etalii.net/adp/>.
+ADP, A Different Perspective, is a range of task-focused tools: diagrams, designers and editors. Its documentation is at <https://akmeon.net/>.
 
 ## Licence
 
